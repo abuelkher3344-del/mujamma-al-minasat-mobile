@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "id": "web-abuelkher",
+      "title": "موقع أبو الخير للتقنية",
+      "tag": "موقع ويب",
+      "platform": "website",
+      "url": "https://abuelkher3344-del.github.io/",
+      "category": "web"
+    },
+    {
+      "id": "web-fastsafe",
+      "title": "موقع نقل العفش",
+      "tag": "موقع ويب",
+      "platform": "website",
+      "url": "https://abuelkher3344-del.github.io/fast-safe-moving-sa/",
+      "category": "web"
+    },
+    {
+      "id": "tg-official",
+      "title": "قناة تليجرام الرسمية (أبو الخير للتقنية والحلول الرقمية)",
+      "tag": "تليجرام",
+      "platform": "telegram",
+      "url": "https://t.me/abu_elkher_tech_hub",
+      "category": "messaging"
+    },
+    {
+      "id": "li-main",
+      "title": "لينكدإن (LinkedIn)",
+      "tag": "لينكدإن",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/in/mahmoud-abu-elkher-5a660a456",
+      "category": "social"
+    },
+    {
+      "id": "yt-kikaty",
+      "title": "يوتيوب — كيكاتي (Kikaty)",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@kikaaa120",
+      "category": "youtube"
+    },
+    {
+      "id": "yt-mishkat",
+      "title": "يوتيوب — مشكاة النبوة",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@mishkatalnubuwa",
+      "category": "youtube"
+    },
+    {
+      "id": "yt-khabaya",
+      "title": "يوتيوب — خبايا الموبايل",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@KhabayaMobile",
+      "category": "youtube"
+    },
+    {
+      "id": "yt-aklwshurb",
+      "title": "يوتيوب — أكل وشرب صح",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://youtube.com/@aklwshurbsah?si=L0aCyDH1znKNcCEH",
+      "category": "youtube"
+    },
+    {
+      "id": "yt-phoneconf",
+      "title": "يوتيوب — اعترافات الهاتف",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://youtube.com/@phoneconfessions?si=ji9TSjxhz8_eb9ZX",
+      "category": "youtube"
+    },
+    {
+      "id": "yt-laqta",
+      "title": "يوتيوب — لقطة من التاريخ",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://youtube.com/@laqtaminaltarikh-h5p?si=7VVOX072dkaHSOBz",
+      "category": "youtube"
+    },
+    {
+      "id": "yt-matbakh",
+      "title": "يوتيوب — علم المطبخ",
+      "tag": "يوتيوب",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@ElmElMatbakh",
+      "category": "youtube"
+    },
+    {
+      "id": "tt-main",
+      "title": "تيك توك — الحساب الأول",
+      "tag": "تيك توك",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@abuelkher2233",
+      "category": "social"
+    },
+    {
+      "id": "tt-second",
+      "title": "تيك توك — الحساب الثاني",
+      "tag": "تيك توك",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@tota2sat",
+      "category": "social"
+    },
+    {
+      "id": "ig-kikaty",
+      "title": "إنستغرام",
+      "tag": "إنستغرام",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/kikaty232",
+      "category": "social"
+    },
+    {
+      "id": "snap-kikaty",
+      "title": "سناب شات",
+      "tag": "سناب شات",
+      "platform": "snapchat",
+      "url": "https://www.snapchat.com/add/kikaty232?share_id=VCciozzUDzU&locale=ar-AE",
+      "category": "social"
+    },
+    {
+      "id": "fb-1",
+      "title": "فيسبوك 1",
+      "tag": "فيسبوك",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/1ANyffyWdZ/",
+      "category": "social"
+    },
+    {
+      "id": "fb-2",
+      "title": "فيسبوك 2",
+      "tag": "فيسبوك",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/1AP2f9zCzU/",
+      "category": "social"
+    },
+    {
+      "id": "fb-3",
+      "title": "فيسبوك 3",
+      "tag": "فيسبوك",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/1HJUTgCWv4/",
+      "category": "social"
+    },
+    {
+      "id": "tg-fx",
+      "title": "تليجرام (التداول MT5)",
+      "tag": "تليجرام",
+      "platform": "telegram",
+      "url": "https://t.me/elkher_fx",
+      "category": "messaging"
+    },
+    {
+      "id": "x-main",
+      "title": "X (تويتر)",
+      "tag": "X (تويتر)",
+      "platform": "x",
+      "url": "https://x.com/MahmoudAbuv8",
+      "category": "social"
+    },
+    {
+      "id": "wa-channel",
+      "title": "قناة واتساب",
+      "tag": "واتساب",
+      "platform": "whatsapp",
+      "url": "https://whatsapp.com/channel/0029Vb9ulZl23n3oe1DsxA3b",
+      "category": "messaging"
+    },
+    {
+      "id": "ig-tech",
+      "title": "إنستغرام الجديد",
+      "tag": "إنستغرام",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/abuelkher_tech/",
+      "category": "social"
+    },
+    {
+      "id": "threads-tech",
+      "title": "Threads",
+      "tag": "Threads",
+      "platform": "threads",
+      "url": "https://www.threads.net/@abuelkher_tech",
+      "category": "social"
+    }
+  ]
+}

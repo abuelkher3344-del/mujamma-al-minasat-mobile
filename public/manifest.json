@@ -1,0 +1,41 @@
+{
+  "id": "./?source=mujamma-mobile-pwa",
+  "name": "مجمع المنصات الخاص — نسخة الموبايل",
+  "short_name": "مجمع المنصات",
+  "description": "النسخة الموحدة المتجاوبة لإدارة وفتح جميع منصاتك الـ 23 مباشرة من الموبايل مع حفظ إعداداتك محلياً على جهازك فقط.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "categories": ["productivity", "social", "business"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

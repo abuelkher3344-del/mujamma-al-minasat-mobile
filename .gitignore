@@ -1,0 +1,43 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+security_keys/
+*.jks
+*.keystore
+signing-info.txt
+
+# Android Build Artifacts (NEVER commit)
+*.aab
+*.apk
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Security & Build Hygiene
+*.p12
+*.pem
+build/
+
+# Mandatory Secrets & Signing Protection
+*.key
+*signing-info*
+signing/keys/
+*.idsig
+admin-and-env-info.txt
+مهم_جداً_لا_غنى_عنه/
+التحديثات المستقبلية والباسورد/
+الكلمات السرية ومفاتيح التحديثات المستقبلية/
+ملفات البيئة السرية/
+
+# Private local channel profiles (NEVER commit)
+my-private-platforms*.json
+*.private.json
